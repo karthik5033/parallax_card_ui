@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parallax Depth Cards</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Import Vue.js (the same version CodePen uses) -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+  </head>
+  <body>
+    <h1 class="title">Hi,myself Karthik K.P</h1>
+    <h1 class="title">Click the cards to redirect to my profiles</h1>
+
+    <div id="app" class="container">
+  <a href="https://your-college-site-or-portfolio-link" target="_blank">
+    <card data-image="rvce.jpg">
+      <h1 slot="header">Education</h1>
+      <p slot="content">
+        Currently pursuing B.Tech in Information Science and Engineering at RVCE
+      </p>
+    </card>
+  </a>
+
+  <a href="https://leetcode.com/u/karthik5033" target="_blank">
+    <card data-image="LeetCode_Sharing.png">
+      <h1 slot="header">CP</h1>
+      <p slot="content">
+        I love Competitive Coding, Click to visit my LeetCode Profile
+      </p>
+    </card>
+  </a>
+
+  <a href="https://github.com/karthik5033" target="_blank">
+    <card data-image="GitHub.jpg">
+      <h1 slot="header">Github</h1>
+      <p slot="content">Click to visit my Github Profile.</p>
+    </card>
+  </a>
+
+  <a href="https://www.linkedin.com/in/karthikkp5033" target="_blank">
+    <card data-image="link.png">
+      <h1 slot="header">LinkedIn</h1>
+      <p slot="content">Click to visit my LinkedIn Profile.</p>
+    </card>
+  </a>
+</div>
+
+
+    <script src="app.js"></script>
+  </body>
+</html>
